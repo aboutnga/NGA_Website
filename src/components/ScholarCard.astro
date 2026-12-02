@@ -1,0 +1,43 @@
+---
+import type { Scholar } from '../data/scholars';
+
+interface Props {
+  scholar: Scholar;
+  compact?: boolean;
+}
+
+const { scholar, compact = false } = Astro.props;
+---
+<article class:list={['scholar-card', { compact }]}>
+  <a class="portrait" href={`/nga-scholars/${scholar.slug}/`} tabindex="-1" aria-hidden="true">
+    <img src={scholar.photo} alt={scholar.photoAlt} width={scholar.photoWidth} height={scholar.photoHeight} decoding="async" loading={compact ? 'lazy' : 'eager'} />
+  </a>
+  <div class="copy">
+    <span class="eyebrow">{scholar.category}</span>
+    <h3>{scholar.name}</h3>
+    <p class="role">{scholar.role}<br />{scholar.organization}</p>
+    {!compact && <p class="summary">{scholar.summary}</p>}
+    <a class="btn btn-primary" href={`/nga-scholars/${scholar.slug}/`}
+      aria-label={`Read ${scholar.name}’s profile`}>Read profile →</a>
+  </div>
+</article>
+
+<style>
+  .scholar-card { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); border:1px solid var(--line); background:#f1f5fa; }
+  .portrait { display:block; }
+  .portrait img { display:block; width:100%; height:100%; aspect-ratio:1; object-fit:cover; }
+  .copy { display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:.65rem; padding:clamp(1rem,3vw,2.5rem); }
+  h3 { margin:0; font-size:clamp(1.6rem,3.6vw,2.65rem); }
+  p { margin:0; }
+  .role { font-weight:700; }
+  .summary { color:var(--muted); }
+  .btn { margin-top:.35rem; }
+  .compact { max-width:620px; grid-template-columns:minmax(0,180px) minmax(0,1fr); }
+  .compact h3 { font-size:1.55rem; }
+  .compact .copy { padding:1rem 1.25rem; }
+  @media (max-width:600px) {
+    .scholar-card:not(.compact) { grid-template-columns:1fr; }
+    .compact { grid-template-columns:minmax(0,32%) minmax(0,1fr); }
+    .compact .copy { padding:.85rem; }
+  }
+</style>

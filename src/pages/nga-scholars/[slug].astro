@@ -1,0 +1,57 @@
+---
+import Base from '../../layouts/BaseLayout.astro';
+import { scholars } from '../../data/scholars';
+
+export function getStaticPaths() {
+  return scholars.map((scholar) => ({ params: { slug: scholar.slug }, props: { scholar } }));
+}
+
+const { scholar } = Astro.props;
+---
+<Base title={`${scholar.name} | NGA Scholars`} description={scholar.summary} active="/programs">
+  <article class="section">
+    <div class="container">
+      <a class="back-link" href="/nga-scholars/">← Back to NGA Scholars</a>
+      <header class="profile-header">
+        <img src={scholar.photo} alt={scholar.photoAlt} width={scholar.photoWidth} height={scholar.photoHeight} decoding="async" />
+        <div>
+          <span class="eyebrow">{scholar.category}</span>
+          <h1>{scholar.name}</h1>
+          <p class="role">{scholar.role}<br />{scholar.organization}</p>
+          <p class="bio">{scholar.bio}</p>
+        </div>
+      </header>
+      <section class="milestones" aria-labelledby="milestones-heading">
+        <h2 id="milestones-heading">Milestones</h2>
+        {scholar.milestones.map((milestone) => (
+          <div class="milestone">
+            <time datetime={milestone.date}>{milestone.dateLabel}</time>
+            <h3>{milestone.title}</h3>
+            <p>{milestone.description}</p>
+            <ul class="source-links">
+              {milestone.links.map((link) => <li><a href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a></li>)}
+            </ul>
+          </div>
+        ))}
+      </section>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .back-link { display:inline-block; margin-bottom:1.4rem; color:var(--burgundy); font-weight:700; }
+  .profile-header { display:grid; grid-template-columns:minmax(0,300px) minmax(0,1fr); align-items:center; gap:clamp(1.25rem,4vw,3rem); }
+  .profile-header img { display:block; width:100%; height:auto; }
+  h1 { margin:.3rem 0 .6rem; font-size:clamp(2.35rem,5vw,3.8rem); }
+  .role { margin:0 0 .8rem; font-weight:700; }
+  .bio, .milestone p { max-width:68ch; color:var(--muted); }
+  .milestones { margin-top:2rem; padding-top:1.75rem; border-top:1px solid var(--line); }
+  .milestone + .milestone { margin-top:1.5rem; }
+  .milestone h3 { margin:.25rem 0 .45rem; }
+  time, .source-links a { color:var(--burgundy); font-weight:700; }
+  .source-links { display:flex; flex-wrap:wrap; gap:.65rem 1.5rem; list-style:none; padding:0; }
+  @media (max-width:650px) {
+    .profile-header { grid-template-columns:1fr; }
+    .profile-header img { max-width:300px; }
+  }
+</style>

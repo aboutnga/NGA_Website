@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/BaseLayout.astro';
+import ScholarCard from '../../components/ScholarCard.astro';
+import { scholars } from '../../data/scholars';
+---
+<Base title="NGA Scholars | Next Generation Advocates" description="Celebrating the achievements and milestones of NGA students." active="/programs">
+  <section class="scholars-banner">
+    <div class="container">
+      <h1>NGA Scholars</h1>
+      <p>Celebrating the achievements and milestones of NGA students.</p>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="scholar-spotlight">
+    <div class="container">
+      <h2 id="scholar-spotlight">Scholar Spotlight</h2>
+      <div class="spotlights">
+        {scholars.map((scholar) => <ScholarCard {scholar} />)}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .scholars-banner { padding:clamp(2.4rem,5vw,4.25rem) 0; color:#fff; background:linear-gradient(110deg,#102a4c,#28547e); }
+  .scholars-banner h1 { margin:0 0 .55rem; color:inherit; font-size:clamp(2.5rem,6vw,4rem); }
+  .scholars-banner p { margin:0; font-size:1.1rem; }
+  .spotlights { display:grid; gap:1.5rem; }
+</style>
