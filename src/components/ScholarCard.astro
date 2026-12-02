@@ -10,7 +10,9 @@ const { scholar, compact = false } = Astro.props;
 ---
 <article class:list={['scholar-card', { compact }]}>
   <a class="portrait" href={`/nga-scholars/${scholar.slug}/`} tabindex="-1" aria-hidden="true">
-    <img src={scholar.photo} alt={scholar.photoAlt} width={scholar.photoWidth} height={scholar.photoHeight} decoding="async" loading={compact ? 'lazy' : 'eager'} />
+    <img src={scholar.photo} alt={scholar.photoAlt} width={scholar.photoWidth} height={scholar.photoHeight}
+      style={scholar.thumbnailPosition ? { 'object-position': scholar.thumbnailPosition } : undefined}
+      decoding="async" loading={compact ? 'lazy' : 'eager'} />
   </a>
   <div class="copy">
     <span class="eyebrow">{scholar.category}</span>
@@ -32,7 +34,9 @@ const { scholar, compact = false } = Astro.props;
   .role { font-weight:700; }
   .summary { color:var(--muted); }
   .btn { margin-top:.35rem; }
-  .compact { max-width:620px; grid-template-columns:minmax(0,180px) minmax(0,1fr); }
+  .compact { grid-template-columns:minmax(0,34%) minmax(0,1fr); background:#fff; }
+  .compact .portrait { position:relative; min-height:150px; }
+  .compact .portrait img { position:absolute; inset:0; }
   .compact h3 { font-size:1.55rem; }
   .compact .copy { padding:1rem 1.25rem; }
   @media (max-width:600px) {

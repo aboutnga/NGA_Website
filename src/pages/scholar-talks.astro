@@ -3,7 +3,6 @@ import Base from '../layouts/BaseLayout.astro';
 import ScholarCard from '../components/ScholarCard.astro';
 import { scholars } from '../data/scholars';
 
-const [featuredScholar] = scholars;
 ---
 <Base title="NGA Scholar Talks" active="/programs">
   <section class="hero">
@@ -11,15 +10,22 @@ const [featuredScholar] = scholars;
     <div class="hero-media"><img src="/images/generated/scholar-talks-hero.png" alt="A student presenting to an audience"/></div>
   </section>
   <section class="section"><div class="container"><h2 class="section-title">From Research to Public Dialogue</h2><div class="rule"></div><div class="grid grid-3">{['Prepare','Present','Engage'].map(x=><div class="colored-title">{x}</div>)}</div></div></section>
-  {featuredScholar && (
+  {scholars.length > 0 && (
     <section class="section soft" aria-labelledby="featured-scholar-heading">
       <div class="container">
         <h2 id="featured-scholar-heading">NGA Scholars</h2>
-        <ScholarCard scholar={featuredScholar} compact />
+        <div class="scholar-spotlights">
+          {scholars.map((scholar) => <ScholarCard {scholar} compact />)}
+        </div>
         <p><a class="scholars-link" href="/nga-scholars/">Explore NGA Scholars →</a></p>
       </div>
     </section>
   )}
   <section class="section soft"><div class="container center"><h2 class="section-title">Explore Student Ideas and Impact</h2><p class="lede">Discover the Community Impact Projects and public work developed by NGA students.</p><div class="actions centered"><a class="btn btn-primary" href="/community-impact">Community Impact Projects</a><a class="btn btn-secondary" href="/student-showcase">Student Showcase</a></div></div></section>
-  <style>.centered{justify-content:center}.scholars-link{color:var(--burgundy);font-weight:700}</style>
+  <style>
+    .centered{justify-content:center}
+    .scholars-link{color:var(--burgundy);font-weight:700}
+    .scholar-spotlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    @media(max-width:650px){.scholar-spotlights{grid-template-columns:1fr}}
+  </style>
 </Base>

@@ -36,6 +36,52 @@ export const scholars = [
       },
     ],
   },
+  {
+    slug: 'brandon-baek',
+    name: 'Brandon Baek',
+    category: 'AI Research & Civic Technology',
+    role: 'Student researcher',
+    organization: 'Creator of GovRoute',
+    photo: '/images/scholars/brandon-baek.jpg',
+    photoAlt: 'Brandon Baek beside his Beyond the Stars research poster',
+    photoWidth: 1031,
+    photoHeight: 588,
+    thumbnailPosition: '4% 42%',
+    photoCaption: 'Presenting at The Coding School’s symposium at Columbia University, 2025',
+    portfolio: 'https://brandonbaek.com/',
+    summary: 'Brandon researches efficient and fair AI and builds tools that help people navigate government services.',
+    bio: 'Brandon is a Korean-American student researcher who explores how AI can work with less data or computation while serving different groups fairly. He also builds civic tools and founded HumanityOverAI to make AI ethics easier to understand.',
+    milestones: [],
+    projects: [
+      {
+        label: 'Research · November 2026',
+        title: 'ExactPHQ',
+        description: 'First author and poster presenter at the IEEE ICDM Teen Research Symposium. The team used existing survey responses to test whether fewer questions could reproduce the full PHQ-9 threshold result. Publication is pending.',
+        links: [{ label: 'Explore the research', url: 'https://brandonbaek.com/#research/exactphq' }],
+      },
+      {
+        label: 'Civic technology · 2026',
+        title: 'GovRoute',
+        description: 'Built a web app that helps people find government offices and navigate common tasks. GovRoute was named a Congressional App Challenge finalist for California’s 28th district.',
+        links: [
+          { label: 'Try GovRoute', url: 'https://project-gov-beige.vercel.app/' },
+          { label: 'Watch the submission', url: 'https://www.youtube.com/watch?v=dmBtTjTluOs' },
+        ],
+      },
+      {
+        label: 'Research · December 2026',
+        title: 'RECHECK-ED',
+        description: 'First author on a retrospective study of when to schedule a flexible emergency department reassessment. Accepted to the IYRC Winter Conference, with a December 19, 2026 presentation scheduled at UCLA.',
+        links: [{ label: 'Explore the research', url: 'https://brandonbaek.com/#research/recheck-ed' }],
+      },
+      {
+        label: 'Research · August 2025',
+        title: 'Beyond the Stars',
+        description: 'Analyzed writing styles across nearly 50,000 IMDb reviews as the sole author. Presented the project at The Coding School’s research symposium at Columbia University.',
+        links: [{ label: 'Explore the research', url: 'https://brandonbaek.com/#research/personas' }],
+      },
+    ],
+  },
 ];
 
 export type Scholar = (typeof scholars)[number];
