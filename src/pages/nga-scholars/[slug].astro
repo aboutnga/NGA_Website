@@ -29,7 +29,27 @@ const { scholar } = Astro.props;
             <h3>{milestone.title}</h3>
             <p>{milestone.description}</p>
             <ul class="source-links">
-              {milestone.links.map((link) => <li><a href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a></li>)}
+              {milestone.links.map((link) => (
+                <li>
+                  <a href={link.url} target="_blank" rel="noopener noreferrer">
+                    {link.kind === 'video' ? (
+                      <div class="source-preview video-preview" aria-hidden="true">
+                        <img src={link.thumbnail} alt="" width="320" height="180" loading="lazy" decoding="async" />
+                        <span class="play-icon">▶</span>
+                      </div>
+                    ) : (
+                      <div class="source-preview web-preview" aria-hidden="true">
+                        <div class="web-address">glendaleca.gov</div>
+                        <div class="web-heading">{link.previewTitle}</div>
+                      </div>
+                    )}
+                    <div class="source-copy">
+                      <span class="source-name">{link.source}</span>
+                      <strong>{link.label} <span aria-hidden="true">↗</span></strong>
+                    </div>
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
         ))}
@@ -48,10 +68,24 @@ const { scholar } = Astro.props;
   .milestones { margin-top:2rem; padding-top:1.75rem; border-top:1px solid var(--line); }
   .milestone + .milestone { margin-top:1.5rem; }
   .milestone h3 { margin:.25rem 0 .45rem; }
-  time, .source-links a { color:var(--burgundy); font-weight:700; }
-  .source-links { display:flex; flex-wrap:wrap; gap:.65rem 1.5rem; list-style:none; padding:0; }
+  time { color:var(--burgundy); font-weight:700; }
+  .source-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; max-width:740px; list-style:none; padding:0; }
+  .source-links a { display:block; height:100%; border:1px solid var(--line); background:#fff; color:var(--navy); text-decoration:none; }
+  .source-links a:hover strong, .source-links a:focus-visible strong { text-decoration:underline; color:var(--burgundy); }
+  .source-preview { aspect-ratio:16/9; overflow:hidden; }
+  .video-preview { position:relative; background:var(--navy); }
+  .video-preview img { display:block; width:100%; height:100%; object-fit:cover; }
+  .play-icon { position:absolute; inset:50% auto auto 50%; transform:translate(-50%,-50%); display:grid; place-items:center; width:3rem; height:2.1rem; border-radius:.45rem; background:#b51d28; color:#fff; }
+  .web-preview { display:grid; grid-template-rows:auto 1fr; background:linear-gradient(120deg,#102a4c,#28547e); color:#fff; }
+  .web-address { padding:.45rem .9rem; background:#edf2f7; color:var(--navy); font-size:.75rem; font-weight:700; }
+  .web-heading { align-self:center; padding:.75rem 1.2rem; font:700 clamp(1rem,2.6vw,1.65rem)/1.2 var(--serif); }
+  .source-copy { display:grid; gap:.25rem; padding:.75rem .9rem; }
+  .source-name { color:var(--muted); font-size:.78rem; }
   @media (max-width:650px) {
     .profile-header { grid-template-columns:1fr; }
     .profile-header img { max-width:300px; }
+  }
+  @media (max-width:480px) {
+    .source-links { grid-template-columns:1fr; }
   }
 </style>

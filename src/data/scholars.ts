@@ -18,8 +18,20 @@ export const scholars = [
         title: 'Appointed Student Ex Officio Commissioner',
         description: 'Glendale’s commission approved Claire’s appointment at its September meeting. Student commissioners take part in discussions as non-voting members of a body that advises the City Council and the Community Services & Parks Department.',
         links: [
-          { label: 'Watch the City’s appointment discussion', url: 'https://www.youtube.com/watch?v=uoWDk6Solzc&t=528s' },
-          { label: 'Visit Glendale’s commission page', url: 'https://www.glendaleca.gov/government/departments/city-clerk/boards-and-commissions/parks-recreation-community-services-commission' },
+          {
+            kind: 'video',
+            label: 'Watch the City’s appointment discussion',
+            url: 'https://www.youtube.com/watch?v=uoWDk6Solzc&t=528s',
+            source: 'YouTube · MyGlendale',
+            thumbnail: '/images/scholars/glendale-commission-meeting.jpg',
+          },
+          {
+            kind: 'webpage',
+            label: 'Visit Glendale’s commission page',
+            url: 'https://www.glendaleca.gov/government/departments/city-clerk/boards-and-commissions/parks-recreation-community-services-commission',
+            source: 'City of Glendale · Official website',
+            previewTitle: 'Parks, Recreation & Community Services Commission',
+          },
         ],
       },
     ],
