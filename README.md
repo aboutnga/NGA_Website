@@ -74,6 +74,8 @@ No Cloudflare Functions, databases, KV namespaces, storage bindings, analytics i
 
 ## Project structure
 
+The Student Showcase shows six locally hosted project previews when Instagram is unavailable. To enable automatic Instagram posts, connect NGA’s professional account through Meta’s Instagram API with Instagram Login, and set its media-read access token as the Cloudflare Pages secret `NGA_INSTAGRAM_ACCESS_TOKEN`. Keep the token current in Cloudflare.
+
 ```text
 public/                 Static assets copied directly to the build
 src/pages/              File-based Astro routes

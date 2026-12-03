@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/BaseLayout.astro';
+import { projects } from '../data/community-projects';
 
 const currentVideos = [
   ['3SJhqs9P4n8', '자녀를 성공시키려면, 세상 뉴스를 잡아라 #보통아이대학보내기'],
@@ -24,17 +25,15 @@ const currentVideos = [
         <div><span class="eyebrow">Instagram</span><h2>Latest NGA Posts</h2></div>
         <a href="https://www.instagram.com/next.generation.advocates/" target="_blank" rel="noreferrer">Open Instagram →</a>
       </div>
-      <p class="lede left-lede">New Instagram posts appear here automatically.</p>
-      <article class="feed-panel instagram-panel">
-        <iframe
-          class="instagram-feed"
-          src="https://www.instagram.com/next.generation.advocates/embed/"
-          title="Latest posts from Next Generation Advocates on Instagram"
-          loading="lazy"
-          allowtransparency="true"
-          scrolling="no"
-        ></iframe>
-      </article>
+      <p id="instagram-status" class="lede left-lede" aria-live="polite">Explore featured NGA student projects below, or visit Instagram for our latest posts.</p>
+      <div id="instagram-grid" class="video-grid">
+        {projects.map(([name, url, image, focus]) => (
+          <a class="video-card post-card" href={url} target="_blank" rel="noreferrer">
+            <div class="thumbnail"><img src={`/images/projects/${image}`} alt="" loading="lazy" style={{ objectPosition: `center ${focus}` }} /></div>
+            <h3>{name}</h3>
+          </a>
+        ))}
+      </div>
     </div>
   </section>
 
@@ -66,6 +65,41 @@ const currentVideos = [
   </section>
 
   <script>
+    const instagramGrid = document.querySelector('#instagram-grid');
+    const instagramStatus = document.querySelector('#instagram-status');
+
+    if (instagramGrid && instagramStatus) {
+      fetch('/api/instagram-feed', { signal: AbortSignal.timeout(7000) })
+        .then((response) => response.ok ? response.json() : null)
+        .then(async (feed) => {
+          if (!Array.isArray(feed?.items) || !feed.items.length) return;
+          const cards = await Promise.all(feed.items.slice(0, 6).map(async (item) => {
+            const image = new Image();
+            image.alt = '';
+            image.src = item.thumbnail;
+            await image.decode();
+
+            const link = document.createElement('a');
+            link.className = 'video-card post-card instagram-post';
+            link.href = item.url;
+            link.target = '_blank';
+            link.rel = 'noreferrer';
+            const thumbnail = document.createElement('div');
+            thumbnail.className = 'thumbnail';
+            thumbnail.append(image);
+            const title = document.createElement('h3');
+            title.textContent = item.title;
+            link.append(thumbnail, title);
+            return link;
+          }));
+          instagramGrid.replaceChildren(...cards);
+          instagramStatus.textContent = 'Recent posts from NGA’s Instagram.';
+        })
+        .catch(() => {
+          // Leave the locally hosted project previews visible.
+        });
+    }
+
     const grid = document.querySelector('#youtube-grid');
     const status = document.querySelector('#youtube-status');
 
@@ -126,9 +160,11 @@ const currentVideos = [
     .page-heading h2{margin:2px 0 0;font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);line-height:1.15}
     .panel-heading a{color:var(--burgundy);font-weight:700;text-decoration:none;white-space:nowrap}
     .left-lede{max-width:none;margin:8px 0 28px;text-align:left}
-    .feed-panel{overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
-    .instagram-panel{width:100%}
-    .instagram-feed{display:block;width:100%;height:960px;overflow:hidden;border:0;background:#fff}
+    #instagram-grid :global(.instagram-post){overflow:hidden;color:var(--ink);background:#fff;border:1px solid var(--line);text-decoration:none}
+    #instagram-grid :global(.instagram-post:hover h3){text-decoration:underline}
+    #instagram-grid :global(.instagram-post .thumbnail){aspect-ratio:1;overflow:hidden}
+    #instagram-grid :global(.instagram-post img){display:block;width:100%;height:100%;object-fit:cover}
+    #instagram-grid :global(.instagram-post h3){margin:0;padding:17px 18px;font-family:var(--serif);font-size:1.08rem;line-height:1.35;overflow-wrap:anywhere}
     .video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
     .video-card{overflow:hidden;color:var(--ink);background:#fff;border:1px solid var(--line);box-shadow:0 8px 25px rgba(16,42,76,.05);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
     .video-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
@@ -141,6 +177,6 @@ const currentVideos = [
     .channel-card p{margin:0;color:#dfeaf4}
     .channel-mark{width:62px;height:46px;display:grid;place-items:center;border-radius:12px;background:#e62117;font-size:1.35rem}
     @media(max-width:900px){.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:620px){.panel-heading{align-items:flex-start;flex-direction:column;gap:8px}.panel-heading a{white-space:normal}.video-grid{grid-template-columns:1fr}.instagram-feed{height:410px}}
+    @media(max-width:620px){.panel-heading{align-items:flex-start;flex-direction:column;gap:8px}.panel-heading a{white-space:normal}.video-grid{grid-template-columns:1fr}}
   </style>
 </Base>
