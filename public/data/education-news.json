@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "category": "Financial Aid",
+      "title": "(GENERAL-26-74) Federal Student Aid Posts Updated Reports to FSA Data Center",
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center",
+      "published": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "category": "Financial Aid",
+      "title": "(CB-26-17) Federal Perkins Loan Servicer Change – School Transition Information",
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-perkins-loan-servicer-change-school-transition-information",
+      "published": "2026-12-02T12:00:00.000Z"
+    },
+    {
       "category": "College Admissions",
       "title": "New Report Demonstrates Urgent Need to Expand High School Level Cybersecurity Courses",
       "source": "College Board",
@@ -43,13 +57,6 @@
       "published": "2026-10-30T12:00:00.000Z"
     },
     {
-      "category": "Education & Careers",
-      "title": "Registered Nurses",
-      "source": "Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5LTJyVmlwdWZWSTJlOHplLXZwZHZ0b2dydHBCMy1OeHpmc3JIOTN1Wkp3d09WajBreHJaVV9HLWp0OEVrTFpDRGdWUkxrTUdJMHF3Mm5rTi0yaUwxaHdURlg1TmpYLUE?oc=5",
-      "published": "2026-10-29T07:00:00.000Z"
-    },
-    {
       "category": "Financial Aid",
       "title": "(GENERAL-26-67) December 2026 Federal Student Aid Training Conference – Registration Information (Updated Oct. 28, 2026)",
       "source": "Federal Student Aid",
@@ -71,19 +78,12 @@
       "published": "2026-10-20T12:00:00.000Z"
     },
     {
-      "category": "Financial Aid",
-      "title": "(LOANS-26-09) HEAL Program Information – Maximum HEAL Program Interest Rates for Quarter Ending Dec. 31, 2026",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-10-19/heal-program-information-maximum-heal-program-interest-rates-quarter-ending-dec-31-2026",
-      "published": "2026-10-19T12:00:00.000Z"
-    },
-    {
-      "category": "Financial Aid",
-      "title": "(EDESUITE-26-07) New Service Release Available for EDExpress for Windows 2026–27 to Update Direct Loan Award Calculations and Resolve Software Issues",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-10-19/new-service-release-available-edexpress-windows-2026-27-update-direct-loan-award-calculations-and-resolve-software-issues",
-      "published": "2026-10-19T12:00:00.000Z"
+      "category": "College Admissions",
+      "title": "Bluebook Recognized with 2026 Gaady Award for Accessibility",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/bluebook-recognized-2026-gaady-award-accessibility",
+      "published": "2026-09-30T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-02T02:46:54.403Z"
+  "updatedAt": "2026-12-03T07:35:06.364Z"
 }
