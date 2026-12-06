@@ -8,11 +8,18 @@
       "published": "2026-12-03T17:18:26.000Z"
     },
     {
-      "category": "Education & Careers",
+      "category": "Financial Aid",
       "title": "(GENERAL-26-74) Federal Student Aid Posts Updated Reports to FSA Data Center",
-      "source": "FSA Partner Connect (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU2puWVBJdk5HOEtrMVVVWG5pYnNuMHZGcDNsajVCTnItcnk3cUdRYnNXbzYwUlFUdjR4TVVLSFFjRUVON2NMNTBQeVN1UWJHYmxNUmVHeWkxWnJ6STh3WFRTYl9RdFZJSUs2VGthRDhSWFc1NVpkY2o3WXJCdTR4MG9WNVZzMnRVQkhiMURXbWRuaE0yY3Bsa3FrcVZBbXNsclBMTGlZZGs4b19CaXhPSnB0RjJ3MHZZMUxhbDVUWkNINUxseHhVX2poMFRFaXc4Smk3QkFiZzVFQ0J0ZWc?oc=5",
-      "published": "2026-12-02T19:49:24.000Z"
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center",
+      "published": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "category": "Financial Aid",
+      "title": "(CB-26-17) Federal Perkins Loan Servicer Change – School Transition Information",
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-perkins-loan-servicer-change-school-transition-information",
+      "published": "2026-12-02T12:00:00.000Z"
     },
     {
       "category": "College Admissions",
@@ -20,6 +27,13 @@
       "source": "College Board",
       "url": "https://newsroom.collegeboard.org/securityupdate",
       "published": "2026-11-19T12:00:00.000Z"
+    },
+    {
+      "category": "Financial Aid",
+      "title": "(APP-26-16) Upcoming FAFSA Fraud Reprocessing Events",
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-11-17/upcoming-fafsa-fraud-reprocessing-events",
+      "published": "2026-11-17T12:00:00.000Z"
     },
     {
       "category": "College Admissions",
@@ -36,6 +50,20 @@
       "published": "2026-11-05T12:00:00.000Z"
     },
     {
+      "category": "Financial Aid",
+      "title": "(GENERAL-26-69) Update to Federal Student Aid “Sender” Email Addresses",
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-11-05/update-federal-student-aid-sender-email-addresses",
+      "published": "2026-11-05T12:00:00.000Z"
+    },
+    {
+      "category": "Financial Aid",
+      "title": "(CB-26-17) FISAP Edit Corrections and Federal Perkins Loan Program Cash on Hand Updates Due Dec. 15, 2026",
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-10-30/fisap-edit-corrections-and-federal-perkins-loan-program-cash-hand-updates-due-dec-15-2026",
+      "published": "2026-10-30T12:00:00.000Z"
+    },
+    {
       "category": "Education & Careers",
       "title": "Registered Nurses",
       "source": "Bureau of Labor Statistics (.gov)",
@@ -43,47 +71,19 @@
       "published": "2026-10-29T07:00:00.000Z"
     },
     {
+      "category": "Financial Aid",
+      "title": "(GENERAL-26-67) December 2026 Federal Student Aid Training Conference – Registration Information (Updated Oct. 28, 2026)",
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-10-22/december-2026-federal-student-aid-training-conference-registration-information-updated-oct-28-2026",
+      "published": "2026-10-22T12:00:00.000Z"
+    },
+    {
       "category": "College Admissions",
       "title": "BigFuture Opens Scholarship Opportunities for the Class of 2029, Starting with a Vision for the Future",
       "source": "College Board",
       "url": "https://newsroom.collegeboard.org/bigfuture-opens-scholarship-opportunities-class-2029-starting-vision-future",
       "published": "2026-10-21T12:00:00.000Z"
-    },
-    {
-      "category": "College Admissions",
-      "title": "Governor Polis Takes Action To Create New Ways to Get Cybersecurity Careers For Students, Give AP Students New Opportunities to Serve in Colorado National Guard",
-      "source": "College Board",
-      "url": "https://newsroom.collegeboard.org/governor-polis-takes-action-create-new-ways-get-cybersecurity-careers-students-give-ap-students-new",
-      "published": "2026-10-20T12:00:00.000Z"
-    },
-    {
-      "category": "College Admissions",
-      "title": "Bluebook Recognized with 2026 Gaady Award for Accessibility",
-      "source": "College Board",
-      "url": "https://newsroom.collegeboard.org/bluebook-recognized-2026-gaady-award-accessibility",
-      "published": "2026-09-30T12:00:00.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "Education pays",
-      "source": "Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3R2tTa01JeklzWHBObU5BcWstemd1OE84OVZ1U2hhUVRuUzRBWklTbGxKTC0tb2l0Zlg4Z1phQ3RUNWNuWV9mWEVneVI5d2lzLVJCNkhkRUFMR2xhbFY5OHF4T2J4ejMwRXJCLWxzQTl0UWM?oc=5",
-      "published": "2026-08-27T07:00:00.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "Home : Occupational Outlook Handbook",
-      "source": "Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBTY3RBdmpieG8xd0Q3VVN2QmQwSlVHeFBWUTNkQWN0b3hDRjNNaFpPZmVfU2lfYWVYY01TYw?oc=5",
-      "published": "2026-08-27T07:00:00.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "Fastest Growing Occupations : Occupational Outlook Handbook",
-      "source": "Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LQVdEX3EzMXNoQXBMY3hsY095dmY1YnFZa0Nhei1oYWY1YnNFTVpOUmVrSElUVm40bjNWbkJGWnBCWFZmTHZnQkZTc2ZSS3hoS0tLb0Jn?oc=5",
-      "published": "2026-08-27T07:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-06T07:41:20.254Z"
+  "updatedAt": "2026-12-06T20:37:08.577Z"
 }
