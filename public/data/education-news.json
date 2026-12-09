@@ -22,24 +22,17 @@
       "published": "2026-11-05T12:00:00.000Z"
     },
     {
-      "category": "Financial Aid",
-      "title": "One Big Beautiful Bill Act Updates",
-      "source": "Federal Student Aid (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OTi1TTDRxOURtbTF4dnJuU3hVbzVaY0dUNFloRE1MSVJqakNZV3AzWUVxR3ViekhWYTgyandkbERRMDlCYnJ4Q3RaSEc1NGxtT2xDME83SVdWemdfbzN1S0FrX0FQQQ?oc=5",
-      "published": "2026-10-30T07:00:00.000Z"
+      "category": "Education & Careers",
+      "title": "Registered Nurses",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5LTJyVmlwdWZWSTJlOHplLXZwZHZ0b2dydHBCMy1OeHpmc3JIOTN1Wkp3d09WajBreHJaVV9HLWp0OEVrTFpDRGdWUkxrTUdJMHF3Mm5rTi0yaUwxaHdURlg1TmpYLUE?oc=5",
+      "published": "2026-10-29T07:00:00.000Z"
     },
     {
       "category": "Education & Careers",
       "title": "Physical Therapists",
       "source": "Bureau of Labor Statistics (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OWjlpY0hUSW12cjRQbmllRDMyWWsyY3dNWHc3VllFZjFkSGx0OUtQMTk1VTFzMFJwbE1HN3ZYa0thZnhlWVE5SmVjU192NzZrLXVXYkFSTGU3Q3ljQndEdGptNWRJT3RxTUE?oc=5",
-      "published": "2026-10-29T07:00:00.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "Registered Nurses",
-      "source": "Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5LTJyVmlwdWZWSTJlOHplLXZwZHZ0b2dydHBCMy1OeHpmc3JIOTN1Wkp3d09WajBreHJaVV9HLWp0OEVrTFpDRGdWUkxrTUdJMHF3Mm5rTi0yaUwxaHdURlg1TmpYLUE?oc=5",
       "published": "2026-10-29T07:00:00.000Z"
     },
     {
@@ -83,7 +76,14 @@
       "source": "Federal Student Aid (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tcXJISEp6QmRabGpENXdOY1lsMjNSSk1YLXc2TkNfbFBGSG9GZS16cGd4cTVoZWk2U25xV2dUbjRWbnR0dnQ0T1EtSzEtSjFnY3dQMW9nVGo?oc=5",
       "published": "2026-04-27T17:52:33.000Z"
+    },
+    {
+      "category": "Financial Aid",
+      "title": "Nelnet",
+      "source": "Nelnet (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1lZGFWdnpKZlpSYW0yMUx1SnZFd2hKSkpFTlBXd0R2Y1Vxak0wWU9laC1GZkJQcG4zbjZkRFZucjZJbkZK?oc=5",
+      "published": "2024-03-15T02:33:46.000Z"
     }
   ],
-  "updatedAt": "2026-12-08T18:38:15.808Z"
+  "updatedAt": "2026-12-09T11:33:47.139Z"
 }
