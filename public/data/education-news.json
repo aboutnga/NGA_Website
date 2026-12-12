@@ -1,11 +1,39 @@
 {
   "items": [
     {
+      "category": "Education & Careers",
+      "title": "U.S. Department of Education Terminates American Bar Association Council of the Section of Legal Education and Admissions to the Bar as a Federally Recognized Accreditor",
+      "source": "U.S. Department of Education (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaXhMRE5sdThkajBfVnA0V3E2RDh3YXdLNEhISm1MYUJmcE1tY3JCUGthYzZObko2ckpVRF9HeEp4VFZOd2xVSlVGU1NtZEJTQ3Y1THFwQ0ZtaE5MODZJUGhnX1EyLWFjTWRwOFZ0c3VVN0FMdXlTSWJqNjBwZTZBY0EwZGd1UkVNaWhfbmVoeWJGVTZ4T2E2LXZaaHdOVmU2NUtYbmY3X1g4eU5GNlZQQlFaeVRjNzJncjN0RXdxWGU0QnhYcElwU2IzZ0UyV2Y0dHJMY055Y3BIZGRXY244V1kyd0sxZjROWF84TWxLUTlLbFhhUU1zQm5oMzRMOWhCb3FrNm04MkNCN1kxa1dQdQ?oc=5",
+      "published": "2026-12-09T22:03:14.000Z"
+    },
+    {
+      "category": "Education & Careers",
+      "title": "Mandatory SAIG/FTI-SAIG Software Upgrade - EDconnect 8.6.2 Security Patch Installation by Jan. 22, 2027 | Knowledge Center",
+      "source": "U.S. Department of Education (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPV1dDalhJZkU1MmNxbUozNlpkS29Jem52ZUYtTzF6b2Z1ZkVVZk1sZHZNUzhqZHBaVjVZX3pjRVdoT1h3dTU5aW1ySmVmX1BXcnVreFIxOERLQi15TllzRzloOVR5Xzc4dm1rU2FQYnd2YTRqYXFQcm9fRmpnRVZKdENwbWFSMVFoT3hHemRDMnFpSU1SZTNDRVQ0TlBkV01LeGZBT3Y0WHhTX2RIeWdjVXp6dXVvM2RJWEhQR0tTbWZORnBRVG9hNEVCbjJBTHlSckkybHEzWUpuNUdkd09rZFc5WmM5bGJmeGpnLWZmbzRMZERuM19YMVlOelBhQjJ0eWZJaUhpdm11cHZEWDJB?oc=5",
+      "published": "2026-12-09T17:26:06.000Z"
+    },
+    {
+      "category": "Education & Careers",
+      "title": "U.S. Department of Education Opens Investigations in New York for Allegedly Depriving Students with Disabilities of Educational Opportunities",
+      "source": "U.S. Department of Education (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOazF1OW9xSUp2MlNJWWNoRE5ocTF6cWtDb3k4c2ZvN3drYlhNZHJHc0JBWm1UcmdkeW5ZLWlMVWFQRU82VmxETEh4UG1VSnR2bFhFRXJtX01zRUU5cVoxdWJrT1hqdzFxNTRIakFUV1ZvRWlJVk8tLVkwRU85M3h6bGhlMExFRUgtM2tuWEtMR2V5QXROazIyN0FadHEtRkZYNzNJZUZqS3lwTUc3cVhDSmxOOUFfRi1LeDBoZjZqTGRDSF9sLXczWFk3akxBbXJGNjM1UWJTTFB3M2VCdEpxdGR5SGd2TkFockFzcU0yYlhJcC14MTd6U1Eta1B2aGgt?oc=5",
+      "published": "2026-12-09T16:08:43.000Z"
+    },
+    {
       "category": "Financial Aid",
       "title": "(GENERAL-26-79) Quick Reference Guide Available for Workforce Pell Reporting in the COD System",
       "source": "Federal Student Aid",
       "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-09/quick-reference-guide-available-workforce-pell-reporting-cod-system",
       "published": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "category": "Education & Careers",
+      "title": "(GENERAL-26-78) SAIG Message Class File Update",
+      "source": "U.S. Department of Education (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdkVvOFpWZXloR0xxZ0daOXN2Qk1fbEQwZUdjamF0RVhRdE5UNEdxN1Myd1E5MDJXNWxQbDBiN1dXaXhfc2dtS0ZIcHAtN3RlZ3dwLW1mc0RYdzhValF6Wi11LUppWjk0aml3UjdaZFVkeUZycnVZYTFfc0Q2T2xWUWRaM0ZNYUJudTEyakxULWVjTlhBUzViZldPUDB5eTBCYm9Fb1l1U0dvTVluVW5EY1JKRG9YdGpGbFE?oc=5",
+      "published": "2026-12-08T20:23:58.000Z"
     },
     {
       "category": "Financial Aid",
@@ -55,35 +83,7 @@
       "source": "Federal Student Aid",
       "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-11-05/update-federal-student-aid-sender-email-addresses",
       "published": "2026-11-05T12:00:00.000Z"
-    },
-    {
-      "category": "Financial Aid",
-      "title": "(CB-26-17) FISAP Edit Corrections and Federal Perkins Loan Program Cash on Hand Updates Due Dec. 15, 2026",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-10-30/fisap-edit-corrections-and-federal-perkins-loan-program-cash-hand-updates-due-dec-15-2026",
-      "published": "2026-10-30T12:00:00.000Z"
-    },
-    {
-      "category": "College Admissions",
-      "title": "BigFuture Opens Scholarship Opportunities for the Class of 2029, Starting with a Vision for the Future",
-      "source": "College Board",
-      "url": "https://newsroom.collegeboard.org/bigfuture-opens-scholarship-opportunities-class-2029-starting-vision-future",
-      "published": "2026-10-21T12:00:00.000Z"
-    },
-    {
-      "category": "College Admissions",
-      "title": "Governor Polis Takes Action To Create New Ways to Get Cybersecurity Careers For Students, Give AP Students New Opportunities to Serve in Colorado National Guard",
-      "source": "College Board",
-      "url": "https://newsroom.collegeboard.org/governor-polis-takes-action-create-new-ways-get-cybersecurity-careers-students-give-ap-students-new",
-      "published": "2026-10-20T12:00:00.000Z"
-    },
-    {
-      "category": "College Admissions",
-      "title": "Bluebook Recognized with 2026 Gaady Award for Accessibility",
-      "source": "College Board",
-      "url": "https://newsroom.collegeboard.org/bluebook-recognized-2026-gaady-award-accessibility",
-      "published": "2026-09-30T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-11T15:15:35.858Z"
+  "updatedAt": "2026-12-12T09:40:28.765Z"
 }
