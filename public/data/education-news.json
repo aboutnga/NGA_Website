@@ -9,7 +9,7 @@
     },
     {
       "category": "Education & Careers",
-      "title": "Mandatory SAIG/FTI-SAIG Software Upgrade - EDconnect 8.6.2 Security Patch Installation by Jan. 22, 2027 | Knowledge Center",
+      "title": "(GENERAL-26-80) Mandatory SAIG/FTI-SAIG Software Upgrade - EDconnect 8.6.2 Security Patch Installation by Jan. 22, 2027",
       "source": "U.S. Department of Education (.gov)",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPV1dDalhJZkU1MmNxbUozNlpkS29Jem52ZUYtTzF6b2Z1ZkVVZk1sZHZNUzhqZHBaVjVZX3pjRVdoT1h3dTU5aW1ySmVmX1BXcnVreFIxOERLQi15TllzRzloOVR5Xzc4dm1rU2FQYnd2YTRqYXFQcm9fRmpnRVZKdENwbWFSMVFoT3hHemRDMnFpSU1SZTNDRVQ0TlBkV01LeGZBT3Y0WHhTX2RIeWdjVXp6dXVvM2RJWEhQR0tTbWZORnBRVG9hNEVCbjJBTHlSckkybHEzWUpuNUdkd09rZFc5WmM5bGJmeGpnLWZmbzRMZERuM19YMVlOelBhQjJ0eWZJaUhpdm11cHZEWDJB?oc=5",
       "published": "2026-12-09T17:26:06.000Z"
@@ -27,13 +27,6 @@
       "source": "Federal Student Aid",
       "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-09/quick-reference-guide-available-workforce-pell-reporting-cod-system",
       "published": "2026-12-09T12:00:00.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "(GENERAL-26-78) SAIG Message Class File Update",
-      "source": "U.S. Department of Education (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdkVvOFpWZXloR0xxZ0daOXN2Qk1fbEQwZUdjamF0RVhRdE5UNEdxN1Myd1E5MDJXNWxQbDBiN1dXaXhfc2dtS0ZIcHAtN3RlZ3dwLW1mc0RYdzhValF6Wi11LUppWjk0aml3UjdaZFVkeUZycnVZYTFfc0Q2T2xWUWRaM0ZNYUJudTEyakxULWVjTlhBUzViZldPUDB5eTBCYm9Fb1l1U0dvTVluVW5EY1JKRG9YdGpGbFE?oc=5",
-      "published": "2026-12-08T20:23:58.000Z"
     },
     {
       "category": "Financial Aid",
@@ -83,7 +76,14 @@
       "source": "Federal Student Aid",
       "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-11-05/update-federal-student-aid-sender-email-addresses",
       "published": "2026-11-05T12:00:00.000Z"
+    },
+    {
+      "category": "Financial Aid",
+      "title": "(CB-26-17) FISAP Edit Corrections and Federal Perkins Loan Program Cash on Hand Updates Due Dec. 15, 2026",
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-10-30/fisap-edit-corrections-and-federal-perkins-loan-program-cash-hand-updates-due-dec-15-2026",
+      "published": "2026-10-30T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-12T09:40:28.765Z"
+  "updatedAt": "2026-12-13T04:33:36.876Z"
 }
