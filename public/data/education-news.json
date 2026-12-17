@@ -1,11 +1,25 @@
 {
   "items": [
     {
-      "category": "Financial Aid",
-      "title": "(APP-26-17) Share Your Feedback: FAFSA Partner Survey Open",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-16/share-your-feedback-fafsa-partner-survey-open",
-      "published": "2026-12-16T12:00:00.000Z"
+      "category": "College Admissions",
+      "title": "FAQs: Institutions",
+      "source": "College Board",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9odlhzMl9hVFNNNTQyRWl0enY5cXhNdE9id2hBMkF4dXhBQzZDNzVPeTZLLVdCVW1QQk82YlhVaFJGY1gyOUN5NFFNVjJpOVgtUE5JQ09ISUNlWll3RzlETU8tVW1BNlpvWkVHOER6QkhKV2s?oc=5",
+      "published": "2026-12-15T22:00:57.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "FAQs: General",
+      "source": "College Board",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3Z0pOdldXSzJkWWlHanNpNEc1NGxmUHpib2gxTGtDNTd3WEJnREtBdmZwRzVqOXgtY01ja3VkZEZfOXFfTFVqWjZzeWJxNDBLRG0yZ3lCSGZQc0FZcm9QandDQjFJWFEzczludg?oc=5",
+      "published": "2026-12-15T22:00:57.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "FAQs: Students and Families",
+      "source": "College Board",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10ZXo0aTFxbkc4VHBmd3NqY0JuZ3d0Wm9DUHJCall6V2x3WVVCZmRJUXNXQW5LTnFlUVpiZ2oxT3duSXVpZXVBa3FnRkVKXzJrM1kySEZlQUU0XzJVUEVTTGlqb09XWjEzb3kyNjQ3ckZ2RzdYdURuVmtR?oc=5",
+      "published": "2026-12-15T22:00:56.000Z"
     },
     {
       "category": "Education & Careers",
@@ -36,54 +50,40 @@
       "published": "2026-12-11T19:12:36.000Z"
     },
     {
-      "category": "Financial Aid",
-      "title": "(GENERAL-26-79) Quick Reference Guide Available for Workforce Pell Reporting in the COD System",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-09/quick-reference-guide-available-workforce-pell-reporting-cod-system",
-      "published": "2026-12-09T12:00:00.000Z"
-    },
-    {
-      "category": "Financial Aid",
-      "title": "(GENERAL-26-74) Federal Student Aid Posts Updated Reports to FSA Data Center",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center",
-      "published": "2026-12-02T12:00:00.000Z"
-    },
-    {
-      "category": "Financial Aid",
-      "title": "(CB-26-17) Federal Perkins Loan Servicer Change – School Transition Information",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-perkins-loan-servicer-change-school-transition-information",
-      "published": "2026-12-02T12:00:00.000Z"
+      "category": "College Admissions",
+      "title": "College Board Security Incident Updates",
+      "source": "College Board",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VMl9feXZOWmowdWlrYUtYQVFrY05VUTd3eXhER2FSdFFSNDlWLVRTa3ExMDJ0bTYyVUZLS004MVFzeDExRGI2T29CSGdSRV9MR0lWb24xdWFvanZ3?oc=5",
+      "published": "2026-11-28T02:58:32.000Z"
     },
     {
       "category": "College Admissions",
       "title": "New Report Demonstrates Urgent Need to Expand High School Level Cybersecurity Courses",
       "source": "College Board",
-      "url": "https://newsroom.collegeboard.org/securityupdates",
-      "published": "2026-11-19T12:00:00.000Z"
-    },
-    {
-      "category": "Financial Aid",
-      "title": "(APP-26-16) Upcoming FAFSA Fraud Reprocessing Events",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-11-17/upcoming-fafsa-fraud-reprocessing-events",
-      "published": "2026-11-17T12:00:00.000Z"
-    },
-    {
-      "category": "College Admissions",
-      "title": "College Board Welcomes Incoming Leadership and New Board of Trustees Members",
-      "source": "College Board",
-      "url": "https://newsroom.collegeboard.org/college-board-welcomes-incoming-leadership-and-new-board-trustees-members",
-      "published": "2026-11-09T12:00:00.000Z"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWGk1VTNiZ1pEYzJqQ1RXQWFnNEhiTC0tMkRwVU1zOGhHS1lMRUFlRU5HN0RxM21wU3NYM3drM29la29JeDM2YmR5TUNoZk14SVlaSkVKd05aWWJKWkpOUG9qR1FYNExyU1Z6cHhsLU9hTEc2S2Q1Z010UHNhQWdVWW1RVnNGSENXR2ZNaWlYd3dEU1FmVmFndlF0QlFRUmJRUk84a1J5Q29XVGRlMHEySkhHSkVMRkE?oc=5",
+      "published": "2026-11-19T08:00:00.000Z"
     },
     {
       "category": "College Admissions",
       "title": "Average Sticker Prices at Public Colleges Rise Less than Inflation; Grant Aid Brings Average Net Tuition at Public 4-Year Colleges Below $2,000",
       "source": "College Board",
-      "url": "https://newsroom.collegeboard.org/average-sticker-prices-public-colleges-rise-less-inflation-grant-aid-brings-average-net-tuition",
-      "published": "2026-11-05T12:00:00.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOXZOV3dqM192OGhrX1dINnZGV3FyN1lmTXAtOWw5c3g5LV9YRXFYM015NFNoNmppR0RWejdiMFZEdDl1NG90NFlqVW9sY2doSzNZeTVaR1h6LVowc3BnRVgxQmRnYThtX2FwMUNjLXRsQVJDMkg1NHFzZS1KYm5DYktoT096UG1GbXRESk1XQ0FWa0JZbEJDcFUzREd2cjdaNG8wMlhDR1dmVktMOE5mQlhUWFBoUGR0bWJ0bzhYSWtldGRXTzRmTw?oc=5",
+      "published": "2026-11-05T08:00:00.000Z"
+    },
+    {
+      "category": "Education & Careers",
+      "title": "Education pays",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3R2tTa01JeklzWHBObU5BcWstemd1OE84OVZ1U2hhUVRuUzRBWklTbGxKTC0tb2l0Zlg4Z1phQ3RUNWNuWV9mWEVneVI5d2lzLVJCNkhkRUFMR2xhbFY5OHF4T2J4ejMwRXJCLWxzQTl0UWM?oc=5",
+      "published": "2026-08-27T07:00:00.000Z"
+    },
+    {
+      "category": "Education & Careers",
+      "title": "Home : Occupational Outlook Handbook",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBTY3RBdmpieG8xd0Q3VVN2QmQwSlVHeFBWUTNkQWN0b3hDRjNNaFpPZmVfU2lfYWVYY01TYw?oc=5",
+      "published": "2026-08-27T07:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-16T21:08:34.756Z"
+  "updatedAt": "2026-12-17T05:59:00.168Z"
 }
