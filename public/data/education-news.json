@@ -8,34 +8,6 @@
       "published": "2026-12-16T12:00:00.000Z"
     },
     {
-      "category": "Education & Careers",
-      "title": "U.S. Department of Education Debunks Teachers’ Union’s Propaganda About the Education Freedom Tax Credit",
-      "source": "U.S. Department of Education (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc2VWcGdCTVR3ZlMweGpFS3oxUVphdmFZWHpGMUNYYkZ4b005MWQ2ZzlPQUF2alV2WWZOc0d0RE5GVEJsYWJyVzNMTFFqUkxGNldJVl8ybkp3d2hzRkk5NmNEQkV1WGd0OXNUUVBMMmNrdGJrSHFiUk1lcE1NWEVJOXNLR3dWdWlYdFNFcnQ0MmpuMjhHOVpWd2dkS0VGb3NuaHkxWVRJN0kyMnc5M1ZzV0VoVlN5THFTTVRHb1B0VXgyWmYzc3NMX09lUTJWTHlOVzNJMDI2UQ?oc=5",
-      "published": "2026-12-15T21:15:01.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "U.S. Department of Education Implements Fixes to Public Service Loan Forgiveness Program",
-      "source": "U.S. Department of Education (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYVNKLU52aGhIZXhOSUx5R2MyLWdiajlaUDNUMEdsRnVySmYwSnhXOXhYT2tWaEJyUko5eUhablZGRUtRM00zSWNrQm95VG03SGJsYTJTcGhLUGFnRWZDMi1RcmtWNXE2bVJuSjRHcG5hN1pXWmxTSnRlR3d4RmR4R2VmaFZ3VHNXNWRHMkVHa2dyd3BHVXhvSThQcFhIZG1ROWduZlUwSTJ5SEJDcEpmcXhLT0taQ09xckw1SUJPR043TGNEcmc?oc=5",
-      "published": "2026-12-14T22:00:23.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "U.S. Department of Education Announces Negotiated Rulemaking to Streamline and Simplify America’s Postsecondary Education System",
-      "source": "U.S. Department of Education (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQenZkdnRxdnFiU2pKdVdQdGR6dzRVRUJuOTU0TXgxUHJsQmwxVTUzYXFETkRYN1hQS2YwM2FuMVZtTDc0RjdQMW9rbFJJYl81anJjc1dTWDdGdmJVQXNPY013U0F1S25USGNGYXpTWEwwZWdWdVBvbmh0dS1FZkpkVmk1aWgzLW1CNm1xZTMtYk9ncEhXaFJySDhwLTJCVmE3dXBHdGRMNkV5R0pTYm1ZR2tkUXluRDJGUHJHX3RneEEzbHloODNOX2NObDZxZ1ZoMVhpRnFzbjJoUUNBaGlyWWc5MzBvUUpsQTZOSHdUM2twckRSaDVyVFdR?oc=5",
-      "published": "2026-12-14T19:00:27.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "(GEN-26-07) Implementation of Distance Education Reporting in National Student Loan Data System (NSLDS)",
-      "source": "FSA Partner Connect (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdjkxMW1wNjlnZ3lLbXBqYkNmdnp4dW5fZEV2YzM4YWF0bnVzX3Nyb0Y5UkhnWnRIX29TM3huV3NQR0ZMTDZqOTkxaXQtdmh1STRRR090Rndhdnk5RDM0OU9FTV9zMlVNMjZVX0JzOVRuMmlyNmlZamFrS0dIeldqUG84cFJ3QV9TbGdRcWlwODFoeDZFemtEbWh1ME9zN3d1OURJYzk3N2NnSEVTUFZJSXRWOUd4T3BvVmpkdGdnZUZiRThIUk93ZHlSdGktdW5Cajg1bEd2M013SUlWMzVkdi04UUdDc3o4UWpPVm5mVmtiZUF3QnA4b0ZSV1hVdw?oc=5",
-      "published": "2026-12-11T19:12:36.000Z"
-    },
-    {
       "category": "Financial Aid",
       "title": "(GENERAL-26-79) Quick Reference Guide Available for Workforce Pell Reporting in the COD System",
       "source": "Federal Student Aid",
@@ -83,7 +55,35 @@
       "source": "College Board",
       "url": "https://newsroom.collegeboard.org/average-sticker-prices-public-colleges-rise-less-inflation-grant-aid-brings-average-net-tuition",
       "published": "2026-11-05T12:00:00.000Z"
+    },
+    {
+      "category": "Financial Aid",
+      "title": "(GENERAL-26-69) Update to Federal Student Aid “Sender” Email Addresses",
+      "source": "Federal Student Aid",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-11-05/update-federal-student-aid-sender-email-addresses",
+      "published": "2026-11-05T12:00:00.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "BigFuture Opens Scholarship Opportunities for the Class of 2029, Starting with a Vision for the Future",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/bigfuture-opens-scholarship-opportunities-class-2029-starting-vision-future",
+      "published": "2026-10-21T12:00:00.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "Governor Polis Takes Action To Create New Ways to Get Cybersecurity Careers For Students, Give AP Students New Opportunities to Serve in Colorado National Guard",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/governor-polis-takes-action-create-new-ways-get-cybersecurity-careers-students-give-ap-students-new",
+      "published": "2026-10-20T12:00:00.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "Bluebook Recognized with 2026 Gaady Award for Accessibility",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/bluebook-recognized-2026-gaady-award-accessibility",
+      "published": "2026-09-30T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-17T13:16:40.706Z"
+  "updatedAt": "2026-12-17T22:10:11.618Z"
 }
