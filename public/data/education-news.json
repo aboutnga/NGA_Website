@@ -2,6 +2,13 @@
   "items": [
     {
       "category": "Education & Careers",
+      "title": "Special Education Evidence Hubs Program - 84.324E",
+      "source": "Institute of Education Sciences (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGdDUFlhbTN2VG5Fd0V6NTRCbWlDSEx4TWpscU1Id0ZHYTFLMkluY3FJdUsyakNqdldkUHR0R2RuWHVhUGRxNXlZcUMxMWM1bW8tSUhMRmFuSldpUUcyQV90UWhUQjc3Z0ozM0JwdUdfYTFOSi14RUl2QnVTcWJoN3Q1ODV1d255N2NBdDZNRQ?oc=5",
+      "published": "2026-12-18T15:02:30.000Z"
+    },
+    {
+      "category": "Education & Careers",
       "title": "Education Evidence Hubs Program - 84.305E",
       "source": "Institute of Education Sciences (.gov)",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlp5al8tNEktSTBKZ2k0VmNmZW5rUjNPWlZRbC1qak5fWDVKNE53cjM1X01ubW1WbzZKZmNzcl9mOEJOUDgxNGdKZUxoY0lMTTU0ZkhhUjFmMUpKdXBMYTMtOXk2akltckt2eHJFSktaOFA3VVFLeGVzWFFkc0NsZ3BRY2o?oc=5",
@@ -15,25 +22,11 @@
       "published": "2026-12-18T14:55:05.000Z"
     },
     {
-      "category": "Financial Aid",
-      "title": "(APP-26-17) Share Your Feedback: FAFSA Partner Survey Open",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-16/share-your-feedback-fafsa-partner-survey-open",
-      "published": "2026-12-16T12:00:00.000Z"
-    },
-    {
       "category": "Education & Careers",
       "title": "(GENERAL-26-81) 2027 FSA Training Conference Location and Dates",
       "source": "U.S. Department of Education (.gov)",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEp5UG4zN210RHppc0QyUmRFVFIwcXZMQlA3bWUwZ01obVNHWGMyc2VVVFA0M0Vxc2IwSXB1QUFiR3h1bEJfbmw4V2s5dVRRUWppbTRjbW9SVUpBOTVEdTRlanI0OVlVc0Z4S0VFOTA3QTZOejRDV252QU9Md2NZaF9oVk91NkVRbi02azR1cmk5UGlHbE0tb1MxM0hzZTZ3T0FodEE2c3ZycjBfeVNIY2VBTmFESFZkSGs3V3pQbjJFdnYzZHVVSU8yeFRwblMy?oc=5",
       "published": "2026-12-16T11:22:22.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "U.S. Department of Education Debunks Teachers’ Union’s Propaganda About the Education Freedom Tax Credit",
-      "source": "U.S. Department of Education (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc2VWcGdCTVR3ZlMweGpFS3oxUVphdmFZWHpGMUNYYkZ4b005MWQ2ZzlPQUF2alV2WWZOc0d0RE5GVEJsYWJyVzNMTFFqUkxGNldJVl8ybkp3d2hzRkk5NmNEQkV1WGd0OXNUUVBMMmNrdGJrSHFiUk1lcE1NWEVJOXNLR3dWdWlYdFNFcnQ0MmpuMjhHOVpWd2dkS0VGb3NuaHkxWVRJN0kyMnc5M1ZzV0VoVlN5THFTTVRHb1B0VXgyWmYzc3NMX09lUTJWTHlOVzNJMDI2UQ?oc=5",
-      "published": "2026-12-15T21:15:01.000Z"
     },
     {
       "category": "Education & Careers",
@@ -43,34 +36,6 @@
       "published": "2026-12-14T19:00:27.000Z"
     },
     {
-      "category": "Financial Aid",
-      "title": "(GENERAL-26-79) Quick Reference Guide Available for Workforce Pell Reporting in the COD System",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-09/quick-reference-guide-available-workforce-pell-reporting-cod-system",
-      "published": "2026-12-09T12:00:00.000Z"
-    },
-    {
-      "category": "Education & Careers",
-      "title": "Mandatory SAIG/FTI-SAIG Software Upgrade - EDconnect 8.6.2 Security Patch Installation by Jan. 22, 2027 (Updated Dec. 15, 2026) | Knowledge Center",
-      "source": "U.S. Department of Education (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZlkyXzgwX2VIRWFKYmJxRlNzTFBuSUthMXIyQjVNS1JtY1UxcE95ak9xZk1sWnRnRlhZc3g3OGtPT2RwdGZYUzhzX3g0MjBtOGFmUjlicUpJcjFLcXZOTVJXbnlrVVAtM2NfdFhfYV9Vc2kyS3FwR2o3dVZtbEFqdmZEdy1uRlBNMm94TWNHOXZDb1UwT1drOWVfeGZFdHVaS2tPMlo0bUxQRms1VlhvQjdVWnl0RG9CM0FOeEU4QkFOTjRFWWtIQk9pT2RLNC0zNlhvR2ZmRW4yUV9QbHVnMnNqVldoN29OeW1iTWNNWGxaenhBYVE3RG8zMDBJYllrbGNaWjBONGQ3cWNieDRiTnh0N21acnF3OVR2TFFkS0s1R3FydVZrME5R?oc=5",
-      "published": "2026-12-09T08:00:00.000Z"
-    },
-    {
-      "category": "Financial Aid",
-      "title": "(GENERAL-26-74) Federal Student Aid Posts Updated Reports to FSA Data Center",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center",
-      "published": "2026-12-02T12:00:00.000Z"
-    },
-    {
-      "category": "Financial Aid",
-      "title": "(CB-26-17) Federal Perkins Loan Servicer Change – School Transition Information",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-perkins-loan-servicer-change-school-transition-information",
-      "published": "2026-12-02T12:00:00.000Z"
-    },
-    {
       "category": "College Admissions",
       "title": "New Report Demonstrates Urgent Need to Expand High School Level Cybersecurity Courses",
       "source": "College Board",
@@ -78,12 +43,47 @@
       "published": "2026-11-19T12:00:00.000Z"
     },
     {
-      "category": "Financial Aid",
-      "title": "(APP-26-16) Upcoming FAFSA Fraud Reprocessing Events",
-      "source": "Federal Student Aid",
-      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-11-17/upcoming-fafsa-fraud-reprocessing-events",
-      "published": "2026-11-17T12:00:00.000Z"
+      "category": "College Admissions",
+      "title": "College Board Welcomes Incoming Leadership and New Board of Trustees Members",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/college-board-welcomes-incoming-leadership-and-new-board-trustees-members",
+      "published": "2026-11-09T12:00:00.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "Average Sticker Prices at Public Colleges Rise Less than Inflation; Grant Aid Brings Average Net Tuition at Public 4-Year Colleges Below $2,000",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/average-sticker-prices-public-colleges-rise-less-inflation-grant-aid-brings-average-net-tuition",
+      "published": "2026-11-05T12:00:00.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "BigFuture Opens Scholarship Opportunities for the Class of 2029, Starting with a Vision for the Future",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/bigfuture-opens-scholarship-opportunities-class-2029-starting-vision-future",
+      "published": "2026-10-21T12:00:00.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "Governor Polis Takes Action To Create New Ways to Get Cybersecurity Careers For Students, Give AP Students New Opportunities to Serve in Colorado National Guard",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/governor-polis-takes-action-create-new-ways-get-cybersecurity-careers-students-give-ap-students-new",
+      "published": "2026-10-20T12:00:00.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "Bluebook Recognized with 2026 Gaady Award for Accessibility",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/bluebook-recognized-2026-gaady-award-accessibility",
+      "published": "2026-09-30T12:00:00.000Z"
+    },
+    {
+      "category": "Education & Careers",
+      "title": "Home : Occupational Outlook Handbook",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBTY3RBdmpieG8xd0Q3VVN2QmQwSlVHeFBWUTNkQWN0b3hDRjNNaFpPZmVfU2lfYWVYY01TYw?oc=5",
+      "published": "2026-08-27T07:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:21:01.810Z"
+  "updatedAt": "2026-12-19T21:24:55.743Z"
 }
