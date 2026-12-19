@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/BaseLayout.astro';
 import { projects } from '../data/community-projects';
+import previewData from '../../public/data/project-previews.json';
+const previews = previewData as Record<string, { status: string }>;
 
 const currentVideos = [
   ['3SJhqs9P4n8', '자녀를 성공시키려면, 세상 뉴스를 잡아라 #보통아이대학보내기'],
@@ -27,12 +29,16 @@ const currentVideos = [
       </div>
       <p id="instagram-status" class="lede left-lede" aria-live="polite">Explore featured NGA student projects below, or visit Instagram for our latest posts.</p>
       <div id="instagram-grid" class="video-grid">
-        {projects.map(([name, url, image, focus]) => (
-          <a class="video-card post-card" href={url} target="_blank" rel="noreferrer">
-            <div class="thumbnail"><img src={`/images/projects/${image}`} alt="" loading="lazy" style={{ objectPosition: `center ${focus}` }} /></div>
-            <h3>{name}</h3>
-          </a>
-        ))}
+        {projects.map(([name, url, image, focus]) => {
+          const paused = previews[image]?.status === 'unavailable';
+          const Tag = paused ? 'article' : 'a';
+          return (
+            <Tag class="video-card post-card" {...(!paused ? { href: url, target: '_blank', rel: 'noreferrer' } : {})}>
+              <div class="thumbnail"><img src={`/images/projects/${image}`} alt="" loading="lazy" style={{ objectPosition: `center ${focus}` }} /></div>
+              <h3>{name}{paused && <small class="post-status">Website unavailable</small>}</h3>
+            </Tag>
+          );
+        })}
       </div>
     </div>
   </section>
@@ -169,6 +175,7 @@ const currentVideos = [
     .video-card{overflow:hidden;color:var(--ink);background:#fff;border:1px solid var(--line);box-shadow:0 8px 25px rgba(16,42,76,.05);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
     .video-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
     .video-card h3{margin:0;padding:17px 18px;font-family:var(--serif);font-size:1.08rem;line-height:1.35}
+    .post-status{display:block;color:var(--muted);font:400 .8rem/1.5 var(--sans)}
     .thumbnail{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--navy)}
     .thumbnail img{width:100%;height:100%;object-fit:cover}
     .play{position:absolute;top:50%;left:50%;width:52px;height:38px;display:grid;place-items:center;transform:translate(-50%,-50%);border-radius:10px;color:#fff;background:#e62117;font-size:1.15rem;box-shadow:0 5px 16px rgba(0,0,0,.28)}

@@ -1,4 +1,4 @@
-export const projects = [
+export const projects: [string, string, string, string][] = [
   ['Humanity Over AI', 'https://humanityoverai.org/', 'humanity-over-ai-latest.png', '20%'],
   ['Posture Pal', 'https://posturepal.pages.dev/', 'posture-pal-latest.png', 'top'],
   ['Homemade Delights', 'https://homemade-delights.org/', 'homemade-delights-latest.png', '48%'],

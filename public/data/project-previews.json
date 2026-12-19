@@ -1,0 +1,32 @@
+{
+  "hallyu-apparel-latest.png": {
+    "status": "unavailable",
+    "checkedAt": null,
+    "capturedAt": null
+  },
+  "humanity-over-ai-latest.png": {
+    "status": "available",
+    "checkedAt": "2026-12-19T08:13:33.901Z",
+    "capturedAt": "2026-12-19T08:13:33.901Z"
+  },
+  "posture-pal-latest.png": {
+    "status": "available",
+    "checkedAt": "2026-12-19T08:13:37.211Z",
+    "capturedAt": "2026-12-19T08:13:37.211Z"
+  },
+  "homemade-delights-latest.png": {
+    "status": "available",
+    "checkedAt": "2026-12-19T08:13:39.985Z",
+    "capturedAt": "2026-12-19T08:13:39.985Z"
+  },
+  "student-self-defense-latest.png": {
+    "status": "available",
+    "checkedAt": "2026-12-19T08:13:42.760Z",
+    "capturedAt": "2026-12-19T08:13:42.760Z"
+  },
+  "consumer-resource-center-latest.png": {
+    "status": "available",
+    "checkedAt": "2026-12-19T08:13:45.852Z",
+    "capturedAt": "2026-12-19T08:13:45.852Z"
+  }
+}

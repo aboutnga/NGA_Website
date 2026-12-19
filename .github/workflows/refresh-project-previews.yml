@@ -1,0 +1,39 @@
+name: Refresh community project previews
+
+on:
+  schedule:
+    - cron: '43 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: community-project-previews
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install screenshot browser
+        run: |
+          npm install --no-save --package-lock=false playwright@1.62.1
+          npx playwright install --with-deps chromium
+      - name: Capture project homepages
+        run: node scripts/refresh-project-previews.mjs
+      - name: Publish updated previews
+        shell: bash
+        run: |
+          git add public/images/projects public/data/project-previews.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "NGA Preview Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Refresh community project website previews"
+          git pull --rebase origin main
+          git push origin main
