@@ -16,10 +16,11 @@ const previews = previewData as Record<string, { status: string; capturedAt: str
           const preview = previews[img];
           const paused = preview?.status === 'unavailable';
           const captured = preview?.capturedAt ? new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZone: 'America/Los_Angeles' }).format(new Date(preview.capturedAt)) : null;
+          const imageUrl = `/images/projects/${img}${preview?.capturedAt ? `?v=${encodeURIComponent(preview.capturedAt)}` : ''}`;
           const Tag = paused ? 'article' : 'a';
           return (
             <Tag class="site-preview" {...(!paused ? { href: url, target: '_blank', rel: 'noreferrer' } : {})}>
-              <img src={`/images/projects/${img}`} alt={`${name} website homepage preview`} loading="lazy" style={`object-position:center ${focus}`} />
+              <img src={imageUrl} alt={`${name} website homepage preview`} loading="lazy" style={`object-position:center ${focus}`} />
               <strong>{name}</strong>
               <span class="preview-status">{paused ? 'Website unavailable · saved preview' : captured ? `Preview updated ${captured}` : 'Website preview'}</span>
             </Tag>
