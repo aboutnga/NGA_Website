@@ -1,32 +1,32 @@
 {
   "hallyu-apparel-latest.png": {
     "status": "unavailable",
-    "checkedAt": null,
+    "checkedAt": "2026-12-19T17:18:52.167Z",
     "capturedAt": null
   },
   "humanity-over-ai-latest.png": {
     "status": "available",
-    "checkedAt": "2026-12-19T08:13:33.901Z",
-    "capturedAt": "2026-12-19T08:13:33.901Z"
+    "checkedAt": "2026-12-19T17:18:44.367Z",
+    "capturedAt": "2026-12-19T17:18:44.367Z"
   },
   "posture-pal-latest.png": {
     "status": "available",
-    "checkedAt": "2026-12-19T08:13:37.211Z",
-    "capturedAt": "2026-12-19T08:13:37.211Z"
+    "checkedAt": "2026-12-19T17:18:47.094Z",
+    "capturedAt": "2026-12-19T17:18:47.094Z"
   },
   "homemade-delights-latest.png": {
     "status": "available",
-    "checkedAt": "2026-12-19T08:13:39.985Z",
-    "capturedAt": "2026-12-19T08:13:39.985Z"
+    "checkedAt": "2026-12-19T17:18:49.716Z",
+    "capturedAt": "2026-12-19T17:18:49.716Z"
   },
   "student-self-defense-latest.png": {
     "status": "available",
-    "checkedAt": "2026-12-19T08:13:42.760Z",
-    "capturedAt": "2026-12-19T08:13:42.760Z"
+    "checkedAt": "2026-12-19T17:18:52.223Z",
+    "capturedAt": "2026-12-19T17:18:52.223Z"
   },
   "consumer-resource-center-latest.png": {
     "status": "available",
-    "checkedAt": "2026-12-19T08:13:45.852Z",
-    "capturedAt": "2026-12-19T08:13:45.852Z"
+    "checkedAt": "2026-12-19T17:18:54.988Z",
+    "capturedAt": "2026-12-19T17:18:54.988Z"
   }
 }
