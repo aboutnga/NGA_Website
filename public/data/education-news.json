@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "category": "Education & Careers",
-      "title": "(GENERAL-26-84) Reminder: Reporting Deadline for Section 117 of the Higher Education Act of 1965",
-      "source": "U.S. Department of Education (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRTJnd216TmtZWlh1cGMwU0V3WmFfRzhxZTVBLTBrTU00QUtOZldVNTdaeWUtNXNNVGJyRE0zUFJuQnlLMlZmbk92QkhfeXpTMHNjMVM2M2kybFNTdmJfZGhQUFRLZFlkT3Q2dEk1YXlrSHktZk9tcXFLSnBmTkJ6WC1aMXhoTlZVTGJuZE1wLWNKNVlqRWQyZlRyRU9EaVc1cTdHN3E1cFJPRnJ0SGRaQmJtd2lnNVVKekRPU0NpODhTa3R6bnVZQnAySjRwY0gwTnB6V0RIRVZHaW5sNURPZHctOFVhSXFJ?oc=5",
-      "published": "2026-12-21T19:28:23.000Z"
-    },
-    {
       "category": "Financial Aid",
       "title": "(GENERAL-26-83) December 2026 Federal Student Aid Training Conference – Session Recordings Now Available",
       "source": "Federal Student Aid",
@@ -83,7 +76,14 @@
       "source": "College Board",
       "url": "https://newsroom.collegeboard.org/bigfuture-opens-scholarship-opportunities-class-2029-starting-vision-future",
       "published": "2026-10-21T12:00:00.000Z"
+    },
+    {
+      "category": "College Admissions",
+      "title": "Governor Polis Takes Action To Create New Ways to Get Cybersecurity Careers For Students, Give AP Students New Opportunities to Serve in Colorado National Guard",
+      "source": "College Board",
+      "url": "https://newsroom.collegeboard.org/governor-polis-takes-action-create-new-ways-get-cybersecurity-careers-students-give-ap-students-new",
+      "published": "2026-10-20T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-24T06:14:50.741Z"
+  "updatedAt": "2026-12-24T14:04:48.981Z"
 }
