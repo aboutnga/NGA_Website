@@ -8,13 +8,6 @@
       "published": "2026-12-30T02:00:20.000Z"
     },
     {
-      "category": "Education & Careers",
-      "title": "U.S. Department of Education Issues Proposed Rule to Reduce Federal Burden in Addressing Significant Disproportionality",
-      "source": "U.S. Department of Education (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWXMzSWNSR0N6d0xCb2oxc3JSUkswajFhcUlTb3ZLMTFSV0RocGNpaFNmMWhWWWdVTUlqcFU0T0Q3bFZOMkVGb1dOWU4tdnROelpRZUd1S0FpVllnN20yck05Z29GTlpKdGVEOUQxazhhbk9IZGhickNidkR1VDZ6QWotTFNwTFJkeG42V2U2cHhyeGlTWGl6RzU1VzJULVc3cXZXVVFWZlVWbzZkcGVaOEhzeWVVNEZsai1lSVkwc05UQXNrNjhuUnRONDFvY0huWVZEQlF3d1k5eHcxQWdNbjl0MGJuY3VKWlE?oc=5",
-      "published": "2026-12-28T14:33:32.000Z"
-    },
-    {
       "category": "College Admissions",
       "title": "New Report Demonstrates Urgent Need to Expand High School Level Cybersecurity Courses",
       "source": "College Board",
@@ -65,6 +58,13 @@
     },
     {
       "category": "Financial Aid",
+      "title": "Which FAFSA® form do you need? | FAFSA Form",
+      "source": "Federal Student Aid (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tcXJISEp6QmRabGpENXdOY1lsMjNSSk1YLXc2TkNfbFBGSG9GZS16cGd4cTVoZWk2U25xV2dUbjRWbnR0dnQ0T1EtSzEtSjFnY3dQMW9nVGo?oc=5",
+      "published": "2026-04-27T17:52:33.000Z"
+    },
+    {
+      "category": "Financial Aid",
       "title": "Nelnet",
       "source": "Federal Student Aid (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1lZGFWdnpKZlpSYW0yMUx1SnZFd2hKSkpFTlBXd0R2Y1Vxak0wWU9laC1GZkJQcG4zbjZkRFZucjZJbkZK?oc=5",
@@ -85,5 +85,5 @@
       "published": "2022-09-25T06:25:33.000Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:38:14.900Z"
+  "updatedAt": "2026-12-31T06:34:57.334Z"
 }
